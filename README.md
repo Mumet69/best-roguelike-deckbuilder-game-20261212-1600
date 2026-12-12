@@ -1,8 +1,8 @@
 # The Ninth Tide — Deck of the Drowned Bells
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-best--roguelike--deckbuilder-8a5cf6)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600)
-[![play offline](https://img.shields.io/badge/plays-offline%20in%20your%20browser-2e8b74)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600)
-[![license MIT](https://img.shields.io/badge/license-MIT-c9a227)](LICENSE)
+[![make.fun · best-roguelike-deckbuilder-game-20261212-1600](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
+[![rank](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/Mumet69/best-roguelike-deckbuilder-game-20261212-1600/rank.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
+[![reward](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/Mumet69/best-roguelike-deckbuilder-game-20261212-1600/reward.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
 
 A complete, original roguelike deckbuilder that runs offline in desktop
 Chrome from static files — no build step, no network requests, no libraries.
